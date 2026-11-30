@@ -1,4 +1,4 @@
-# The Doorbell's Ears: Team 27 (neuron), Module 2
+# The Doorbell's Ears: Team 27 (ABSolut), Module 2
 
 The laptop plays the doorbell's microphone and an ESP32-S3-DevKitC-1 **N16R8** plays the doorbell. The laptop streams our 144 one-second clips to the board. The board stores the recording, computes 40 log-mel features per 20 ms **on the board** as the sound arrives, sends them back, and saves the recording to flash so that it survives a power cut.
 
