@@ -1,0 +1,11 @@
+16k_i16_S1       board-laptop |diff|: mean  0.007 dB, worst   0.16 dB (signed mean +0.000); board maths max 0.00020 dB; clipped 0.000% | accuracy laptop 75.0% board 75.0%
+        per class mean |diff|: {'on': 0.006, 'off': 0.007, 'stop': 0.006, 'go': 0.006, '_unknown': 0.006, '_silence': 0.008}
+16k_i8_S1        board-laptop |diff|: mean  2.083 dB, worst  19.95 dB (signed mean +1.761); board maths max 0.00006 dB; clipped 0.000% | accuracy laptop 75.0% board 47.9%
+        per class mean |diff|: {'on': 2.023, 'off': 2.103, 'stop': 1.935, 'go': 1.928, '_unknown': 1.897, '_silence': 2.615}
+16k_i8_S0.75     board-laptop |diff|: mean  1.517 dB, worst  18.09 dB (signed mean +1.145); board maths max 0.00007 dB; clipped 0.000% | accuracy laptop 75.0% board 66.7%
+        per class mean |diff|: {'on': 1.478, 'off': 1.537, 'stop': 1.399, 'go': 1.407, '_unknown': 1.385, '_silence': 1.895}
+16k_i8_S0.5      board-laptop |diff|: mean  1.077 dB, worst  30.07 dB (signed mean +0.682); board maths max 0.00007 dB; clipped 0.127% | accuracy laptop 75.0% board 58.3%
+        per class mean |diff|: {'on': 1.076, 'off': 1.098, 'stop': 1.034, 'go': 1.094, '_unknown': 0.939, '_silence': 1.222}
+8k_i16_nofilter  board-laptop |diff|: mean  8.079 dB, worst  49.93 dB (signed mean +7.916); board maths max 0.00008 dB; clipped 0.000% | accuracy laptop 64.6% board 22.9%
+        per class mean |diff|: {'on': 7.733, 'off': 8.069, 'stop': 8.06, 'go': 7.406, '_unknown': 7.537, '_silence': 9.673}
+saved results/m5_analysis.json, figs/m5_diff_heatmaps.png, figs/m5_accuracy.png, figs/m3_logmel_classes.png

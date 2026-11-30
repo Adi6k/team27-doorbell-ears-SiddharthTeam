@@ -1,0 +1,6 @@
+  COM 2000000  feat=1 asked  16x -> got  6.06x   zero loss
+fastest requested speed with zero loss AND kept up: [{'link': 'USB', 'feat': False, 'speed': 6}, {'link': 'USB', 'feat': True, 'speed': 5}, {'link': 'COM 921600', 'feat': False, 'speed': 2}, {'link': 'COM 921600', 'feat': True, 'speed': 2}, {'link': 'COM 2000000', 'feat': False, 'speed': 6}, {'link': 'COM 2000000', 'feat': True, 'speed': 6}]
+COM 3,000,000 feat=0 speed=0: 288,904 B/s = 9.03x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+COM 3,000,000 feat=1 speed=0: 287,791 B/s = 8.99x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+COM 4,000,000 feat=0 speed=0: 377,418 B/s = 11.79x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+COM 4,000,000 feat=1 speed=0: 370,404 B/s = 11.58x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)

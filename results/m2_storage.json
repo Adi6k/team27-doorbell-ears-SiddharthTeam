@@ -1,0 +1,112 @@
+{
+ "info_before": {
+  "cpu_mhz": 240,
+  "heap_free": 292008,
+  "heap_largest": 237556,
+  "psram_size": 8388608,
+  "psram_free": 8350688,
+  "psram_largest": 8257524,
+  "flash_chip": 16777216,
+  "fs_total": 14548992,
+  "fs_used": 8192,
+  "stored": 0,
+  "where": "none"
+ },
+ "sram": {
+  "reply": "ERR alloc sram want=8000000 largest=192500",
+  "largest": 192500,
+  "bytes": 192000,
+  "seconds": 6.0,
+  "crc_ok": true,
+  "info_after": {
+   "cpu_mhz": 240,
+   "heap_free": 99492,
+   "heap_largest": 44020,
+   "psram_size": 8388608,
+   "psram_free": 8350688,
+   "psram_largest": 8257524,
+   "flash_chip": 16777216,
+   "fs_total": 14548992,
+   "fs_used": 8192,
+   "stored": 192000,
+   "where": "sram"
+  }
+ },
+ "psram": {
+  "bytes": 4608000,
+  "seconds_audio": 144.0,
+  "board": {
+   "why": "end",
+   "frames_ok": 7201,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 0,
+   "dup": 0,
+   "samples": 2304000,
+   "stored": 4608000,
+   "where": "psram",
+   "store_full": 0,
+   "features": 0,
+   "max_us": 0,
+   "avg_us": 0,
+   "uart_errors": 0,
+   "ms": 23751,
+   "lost_samples": 0
+  },
+  "crc_board": 3544481407,
+  "crc_laptop": 3544481407,
+  "crc_ok": true,
+  "stream_seconds": 24.131115583
+ },
+ "save": {
+  "n": 4608000,
+  "us": 58674313,
+  "crc": 3544481407
+ },
+ "info_after_save": {
+  "cpu_mhz": 240,
+  "heap_free": 291684,
+  "heap_largest": 237556,
+  "psram_size": 8388608,
+  "psram_free": 3632092,
+  "psram_largest": 3604468,
+  "flash_chip": 16777216,
+  "fs_total": 14548992,
+  "fs_used": 4628480,
+  "stored": 4608000,
+  "where": "psram"
+ },
+ "dump_before": {
+  "bytes": 4608000,
+  "identical": true,
+  "seconds": 23.982611125000005
+ },
+ "info_after_replug": {
+  "cpu_mhz": 240,
+  "heap_free": 292116,
+  "heap_largest": 237556,
+  "psram_size": 8388608,
+  "psram_free": 8350688,
+  "psram_largest": 8257524,
+  "flash_chip": 16777216,
+  "fs_total": 14548992,
+  "fs_used": 4628480,
+  "stored": 0,
+  "where": "none"
+ },
+ "after_replug": {
+  "crc_flash": {
+   "where": "flash",
+   "n": 4608000,
+   "crc": 3544481407
+  },
+  "crc_psram": {
+   "where": "psram",
+   "n": 0,
+   "crc": 0
+  },
+  "flash_identical": true,
+  "flash_crc_ok": true,
+  "dump_seconds": 23.982605458000002
+ }
+}

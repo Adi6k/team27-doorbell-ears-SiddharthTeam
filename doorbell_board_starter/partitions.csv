@@ -1,0 +1,8 @@
+# Team 27 flash layout for a 16 MB chip (N16R8). Arduino uses this file instead of Tools > Partition Scheme.
+# Needs Tools > Flash Size = 16MB. One 2 MB app (no OTA copy) leaves ~13.9 MB for LittleFS ("spiffs" label).
+# Name,   Type, SubType,  Offset,   Size
+nvs,      data, nvs,      0x9000,   0x5000,
+otadata,  data, ota,      0xe000,   0x2000,
+app0,     app,  ota_0,    0x10000,  0x200000,
+spiffs,   data, spiffs,   0x210000, 0xDE0000,
+coredump, data, coredump, 0xFF0000, 0x10000,

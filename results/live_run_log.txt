@@ -1,0 +1,90 @@
+
+======================================================================
+[t=   0.0 s]  STEP 1: board connected, INFO
+======================================================================
+   port: /dev/cu.usbmodem5C830589611
+   CPU               240 MHz
+   PSRAM size           8,388,608 bytes  (8 MB, Tools > PSRAM = OPI)
+   PSRAM free           8,350,688 bytes
+   flash chip          16,777,216 bytes  (16 MB)
+   file system total   14,548,992 bytes  (Flash Size 16MB + our partitions.csv)
+   file system used     4,628,480 bytes
+
+======================================================================
+[t=   0.5 s]  STEP 2: stream all 144 clips, 16 kHz, filter on, int16, S=1, COM 2,000,000 baud, speed 1x
+======================================================================
+   2,304,000 samples = 4,608,000 bytes = 7,200 packets of 320 samples; laptop CRC d3447e7f
+   features: win 480 (30 ms), hop 320 (20 ms), nfft 512, 40 log-mel bands, computed ON THE BOARD
+   streaming... this takes about 144 s
+
+======================================================================
+[t= 145.1 s]  STEP 3: the board's own summary
+======================================================================
+   frames received OK   7,201   (7,200 data packets + 1 END)
+   bad CRCs             0
+   sequence gaps        0
+   duplicates           0
+   UART errors          0
+   samples received     2,304,000
+   lost samples         0
+   bytes stored (PSRAM) 4,608,000
+   features sent        7,199
+   compute per frame    average 674 us, worst 721 us  (budget 20,000 us = 3.4% used)
+   lag (laptop side)    median 15.9 ms, worst 28.3 ms
+   time on the board    144.0 s for 144 s of audio
+
+======================================================================
+[t= 145.1 s]  STEP 4: SAVE: copy the recording from PSRAM to a file in flash (LittleFS)
+======================================================================
+   saving... about 60 s
+   saved 4,608,000 bytes in 59.1 s; board CRC d3447e7f, laptop CRC d3447e7f -> MATCH
+   file system: 4,628,480 of 14,548,992 bytes used, 9,920,512 free
+
+======================================================================
+[t= 204.7 s]  STEP 5: POWER CUT: unplug BOTH cables now
+======================================================================
+   >>> UNPLUG AT t = 205 s  (write this down for the form) <<<
+   (--skip-unplug: testing only, not waiting)
+   [t= 204.7 s] plugged back in
+
+======================================================================
+[t= 204.7 s]  STEP 6: after the power cut: dump("flash") and check the CRC
+======================================================================
+   board answered again; stored in RAM now: 4608000 bytes (RAM was wiped by the power cut)
+   PSRAM copy: n = 4608000 bytes  -> gone, PSRAM needs power to remember
+   dump("flash"): 4,608,000 bytes in 24.0 s
+   CRC of what we SENT      d3447e7f
+   CRC the BOARD computes   d3447e7f  (of its flash file, 4,608,000 bytes)
+   CRC of what we DUMPED    d3447e7f
+   -> ALL THREE MATCH: the recording survived the power cut, byte for byte
+
+======================================================================
+[t= 231.5 s]  STEP 7: loss accounting and the dataset
+======================================================================
+   OK   packets sent by laptop                       7200   expected 7200
+   OK   packets accepted by board (+END)             7201   expected 7201
+   OK   sequence gaps                                   0   expected 0
+   OK   bad CRCs, laptop -> board                       0   expected 0
+   OK   UART errors                                     0   expected 0
+   OK   samples received                          2304000   expected 2304000
+   OK   lost samples                                    0   expected 0
+   OK   bytes stored                              4608000   expected 4608000
+   OK   feature frames expected                      7199   expected 7199
+   OK   feature frames received                      7199   expected 7199
+   OK   bad CRCs, board -> laptop                       0   expected 0
+   OK   frames on the true time grid                 7199   expected 7199
+   OK   flash CRC after power cut              3544481407   expected 3544481407
+   => NOTHING LOST
+   dataset saved from THIS run
+
+   opened team27_board_dataset.npz: features (7199, 40), settings: fs=16000 antialias=True fmt=i16 S=1 win=480 hop=320 nfft=512 mels=40 mfcc=0 port=COM baud=2000000 speed=1 spp=320 team=27
+     on          1,176 frames
+     off         1,176 frames
+     stop        1,176 frames
+     go          1,176 frames
+     _unknown    1,176 frames
+     _silence    1,176 frames
+     _straddle     143 frames
+     total       7,199 frames   (straddling frames cross two clips: kept, flagged, not used for training)
+
+[t= 231.5 s] done. Unplug happened at t = 205 s.

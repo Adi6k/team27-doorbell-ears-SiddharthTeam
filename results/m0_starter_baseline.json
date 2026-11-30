@@ -1,0 +1,148 @@
+{
+ "info": {
+  "cpu_mhz": 240,
+  "heap_free": 249692,
+  "heap_largest": 155636,
+  "psram_size": 0,
+  "psram_free": 0,
+  "psram_largest": 0,
+  "flash_chip": 16777216,
+  "fs_total": 1441792,
+  "fs_used": 8192,
+  "stored": 0,
+  "where": "none"
+ },
+ "psram_reply": "ERR no psram (Tools > PSRAM)",
+ "sram_too_big_reply": "ERR alloc sram want=8000000 largest=151540",
+ "sram_attempts": [],
+ "sram": {
+  "largest_block": 151540,
+  "bytes": 151040,
+  "seconds_16k_i16": 4.72,
+  "board": {
+   "why": "end",
+   "frames_ok": 237,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 0,
+   "dup": 0,
+   "samples": 75520,
+   "stored": 151040,
+   "where": "sram",
+   "store_full": 0,
+   "features": 0,
+   "max_us": 0,
+   "avg_us": 0,
+   "uart_errors": 0,
+   "ms": 1671
+  },
+  "crc_board": {
+   "where": "sram",
+   "n": 151040,
+   "crc": 456378584
+  },
+  "crc_laptop": 456378584
+ },
+ "sram_plus_4k_reply": "ERR alloc sram want=155636 largest=151540",
+ "slow_com": {
+  "board": {
+   "why": "timeout",
+   "frames_ok": 52,
+   "bad_crc": 3,
+   "bad_len": 0,
+   "seq_gaps": 0,
+   "dup": 0,
+   "samples": 16640,
+   "stored": 0,
+   "where": "none",
+   "store_full": 0,
+   "features": 51,
+   "max_us": 1873935,
+   "avg_us": 1856656,
+   "uart_errors": 2247,
+   "ms": 92949
+  },
+  "frames_back": 51,
+  "expected": 499,
+  "compute_us_median": 1855288.0,
+  "lag_s_last": 93.79646875,
+  "lag_s_max": 93.79646875
+ },
+ "slow_usb": {
+  "board": {
+   "why": "timeout",
+   "frames_ok": 55,
+   "bad_crc": 2,
+   "bad_len": 0,
+   "seq_gaps": 418,
+   "dup": 0,
+   "samples": 17600,
+   "stored": 0,
+   "where": "none",
+   "store_full": 0,
+   "features": 54,
+   "max_us": 1911246,
+   "avg_us": 1857555,
+   "uart_errors": 0,
+   "ms": 98593
+  },
+  "frames_back": 54,
+  "expected": 499,
+  "compute_us_median": 1855280.5,
+  "lag_s_last": 99.37748024999999,
+  "lag_s_max": 99.37748024999999
+ },
+ "skip_crash_note": "win=32 hop=320 crashed the starter: memmove(fbuf, fbuf+hop, win-hop) with win-hop < 0 becomes a huge size_t. Board rebooted (heap_largest back to 204788).",
+ "skip_starter": {
+  "board": {
+   "why": "end",
+   "frames_ok": 248,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 3,
+   "dup": 0,
+   "samples": 79040,
+   "stored": 0,
+   "where": "none",
+   "store_full": 0,
+   "features": 2470,
+   "max_us": 1241,
+   "avg_us": 1174,
+   "uart_errors": 0,
+   "ms": 12468
+  },
+  "frames_back": 2470,
+  "expected": 2500,
+  "lost_features": 30,
+  "first_sample_error_counts": {
+   "0": 100,
+   "640": 1880,
+   "960": 490
+  }
+ },
+ "skip0_starter": {
+  "board": {
+   "why": "end",
+   "frames_ok": 20,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 0,
+   "dup": 0,
+   "samples": 6080,
+   "stored": 0,
+   "where": "none",
+   "store_full": 0,
+   "features": 190,
+   "max_us": 1241,
+   "avg_us": 1174,
+   "uart_errors": 0,
+   "ms": 918
+  },
+  "frames_back": 190,
+  "expected": 200,
+  "lost_features": 10,
+  "first_sample_error_counts": {
+   "320": 190
+  }
+ }
+}

@@ -1,0 +1,258 @@
+{
+ "prediction": {
+  "samples": 2304000,
+  "packets": 7200,
+  "frames": 7199,
+  "bytes": 4608000
+ },
+ "full_run": {
+  "board": {
+   "why": "end",
+   "frames_ok": 7201,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 0,
+   "dup": 0,
+   "samples": 2304000,
+   "stored": 4608000,
+   "where": "psram",
+   "store_full": 0,
+   "features": 7199,
+   "max_us": 716,
+   "avg_us": 673,
+   "uart_errors": 0,
+   "ms": 143986,
+   "lost_samples": 0
+  },
+  "checks": {
+   "packets_sent == predicted": {
+    "got": 7200,
+    "want": 7200,
+    "ok": true
+   },
+   "board frames_ok == packets + END": {
+    "got": 7201,
+    "want": 7201,
+    "ok": true
+   },
+   "seq_gaps == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "bad_crc (laptop->board) == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "dup == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "uart_errors == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "board samples == sent": {
+    "got": 2304000,
+    "want": 2304000,
+    "ok": true
+   },
+   "lost_samples == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "stored bytes == sent": {
+    "got": 4608000,
+    "want": 4608000,
+    "ok": true
+   },
+   "store_full == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "PSRAM CRC == laptop CRC": {
+    "got": 3544481407,
+    "want": 3544481407,
+    "ok": true
+   },
+   "features received == expected": {
+    "got": 7199,
+    "want": 7199,
+    "ok": true
+   },
+   "expected == predicted": {
+    "got": 7199,
+    "want": 7199,
+    "ok": true
+   },
+   "bad_crc (board->laptop) == 0": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   },
+   "first_sample == 320 * frame number": {
+    "got": 0,
+    "want": 0,
+    "ok": true
+   }
+  },
+  "compute_us_median": 675.0,
+  "compute_us_max": 716,
+  "lag_ms_median": 16.029165999995598,
+  "lag_ms_p99": 16.36497549999696,
+  "lag_ms_max": 27.854916000009666,
+  "send_seconds": 144.000489708,
+  "max_db_vs_numpy": 0.00019766305481283553
+ },
+ "skip_10_11_200": {
+  "skip": [
+   10,
+   11,
+   200
+  ],
+  "corrupt": [],
+  "board": {
+   "why": "end",
+   "frames_ok": 298,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 3,
+   "dup": 0,
+   "samples": 95040,
+   "stored": 192000,
+   "where": "psram",
+   "store_full": 0,
+   "features": 294,
+   "max_us": 714,
+   "avg_us": 674,
+   "uart_errors": 0,
+   "ms": 2994,
+   "lost_samples": 960
+  },
+  "packets_sent": 297,
+  "seq_gaps": 3,
+  "bad_crc": 0,
+  "lost_samples": 960,
+  "frames_missing": [
+   9,
+   10,
+   11,
+   199,
+   200
+  ],
+  "frames_should_miss": [
+   9,
+   10,
+   11,
+   199,
+   200
+  ],
+  "missing_matches_prediction": true,
+  "first_sample_on_true_grid": true,
+  "max_db_vs_numpy_at_true_position": 9.416865780309536e-05,
+  "recording_holes_zero_rest_exact": true,
+  "expected": 299,
+  "received": 294
+ },
+ "skip_first": {
+  "skip": [
+   0
+  ],
+  "corrupt": [],
+  "board": {
+   "why": "end",
+   "frames_ok": 40,
+   "bad_crc": 0,
+   "bad_len": 0,
+   "seq_gaps": 1,
+   "dup": 0,
+   "samples": 12480,
+   "stored": 25600,
+   "where": "psram",
+   "store_full": 0,
+   "features": 38,
+   "max_us": 717,
+   "avg_us": 674,
+   "uart_errors": 0,
+   "ms": 385,
+   "lost_samples": 320
+  },
+  "packets_sent": 39,
+  "seq_gaps": 1,
+  "bad_crc": 0,
+  "lost_samples": 320,
+  "frames_missing": [
+   0
+  ],
+  "frames_should_miss": [
+   0
+  ],
+  "missing_matches_prediction": true,
+  "first_sample_on_true_grid": true,
+  "max_db_vs_numpy_at_true_position": 4.7908687321296384e-05,
+  "recording_holes_zero_rest_exact": true,
+  "expected": 39,
+  "received": 38
+ },
+ "corrupt_50": {
+  "skip": [],
+  "corrupt": [
+   50
+  ],
+  "board": {
+   "why": "end",
+   "frames_ok": 100,
+   "bad_crc": 1,
+   "bad_len": 0,
+   "seq_gaps": 1,
+   "dup": 0,
+   "samples": 31680,
+   "stored": 64000,
+   "where": "psram",
+   "store_full": 0,
+   "features": 97,
+   "max_us": 715,
+   "avg_us": 674,
+   "uart_errors": 0,
+   "ms": 995,
+   "lost_samples": 320
+  },
+  "packets_sent": 100,
+  "seq_gaps": 1,
+  "bad_crc": 1,
+  "lost_samples": 320,
+  "frames_missing": [
+   49,
+   50
+  ],
+  "frames_should_miss": [
+   49,
+   50
+  ],
+  "missing_matches_prediction": true,
+  "first_sample_on_true_grid": true,
+  "max_db_vs_numpy_at_true_position": 4.7908687321296384e-05,
+  "recording_holes_zero_rest_exact": true,
+  "expected": 99,
+  "received": 97
+ },
+ "labels": {
+  "counts": {
+   "on": 1176,
+   "off": 1176,
+   "stop": 1176,
+   "go": 1176,
+   "_unknown": 1176,
+   "_silence": 1176,
+   "_straddle": 143
+  },
+  "straddle_frames": 143,
+  "kept": 7056,
+  "note": "first run truncated '_straddle' to '_straddl' (NumPy U8); repaired from the saved straddle flags"
+ }
+}

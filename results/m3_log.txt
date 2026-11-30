@@ -1,0 +1,124 @@
+USB: 499/499 frames, board vs NumPy max 0.00020 dB (mean 0.000003); compute median 675 us, max 718 us; lag median 14.1 ms, max 14.6 ms
+COM: 499/499 frames, board vs NumPy max 0.00020 dB (mean 0.000003); compute median 675 us, max 717 us; lag median 20.2 ms, max 20.8 ms
+30/20 ms, 40 log-mel  :    675 us/frame of 20000 us budget (3.4%); 9,050 B/s back; max diff 0.00020; lost 0
+25/10 ms, 40 log-mel  :    674 us/frame of 10000 us budget (6.7%); 18,100 B/s back; max diff 0.00012; lost 0
+30/20 ms, 13 MFCC     :    706 us/frame of 20000 us budget (3.5%); 3,650 B/s back; max diff 0.00010; lost 0
+25/10 ms, 13 MFCC     :    705 us/frame of 10000 us budget (7.0%); 7,300 B/s back; max diff 0.00009; lost 0
+USB          feat=0 speed=  1: zero loss  (samples 64,000/64,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=0 speed=  2: zero loss  (samples 128,000/128,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=0 speed=  3: zero loss  (samples 192,000/192,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=0 speed=  4: zero loss  (samples 256,000/256,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=0 speed=  5: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=0 speed=  6: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=0 speed=  8: LOSS  (samples 89,600/320,000, gaps 666, bad_crc 360, uart_err 0, lost feat 0)
+USB          feat=0 speed= 10: LOSS  (samples 35,520/320,000, gaps 0, bad_crc 444, uart_err 0, lost feat 0)
+USB          feat=1 speed=  1: zero loss  (samples 64,000/64,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=1 speed=  2: zero loss  (samples 128,000/128,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=1 speed=  3: zero loss  (samples 192,000/192,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=1 speed=  4: zero loss  (samples 256,000/256,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=1 speed=  5: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+USB          feat=1 speed=  6: LOSS  (samples 235,520/320,000, gaps 264, bad_crc 132, uart_err 0, lost feat 290)
+USB          feat=1 speed=  8: LOSS  (samples 35,520/320,000, gaps 0, bad_crc 444, uart_err 0, lost feat 889)
+COM 921600   feat=0 speed=  1: zero loss  (samples 64,000/64,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed=  2: zero loss  (samples 128,000/128,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed=  3: zero loss  (samples 192,000/192,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed=  4: zero loss  (samples 256,000/256,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed=  5: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed=  6: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed=  8: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed= 10: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed= 12: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=0 speed= 16: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  1: zero loss  (samples 64,000/64,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  2: zero loss  (samples 128,000/128,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  3: zero loss  (samples 192,000/192,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  4: zero loss  (samples 256,000/256,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  5: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  6: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed=  8: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed= 10: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed= 12: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 921600   feat=1 speed= 16: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  1: zero loss  (samples 64,000/64,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  2: zero loss  (samples 128,000/128,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  3: zero loss  (samples 192,000/192,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  4: zero loss  (samples 256,000/256,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  5: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  6: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed=  8: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed= 10: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed= 12: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=0 speed= 16: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  1: zero loss  (samples 64,000/64,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  2: zero loss  (samples 128,000/128,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  3: zero loss  (samples 192,000/192,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  4: zero loss  (samples 256,000/256,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  5: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  6: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed=  8: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed= 10: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed= 12: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+COM 2000000  feat=1 speed= 16: zero loss  (samples 320,000/320,000, gaps 0, bad_crc 0, uart_err 0, lost feat 0)
+fastest zero-loss speed: [{'link': 'USB', 'feat': False, 'speed': 6}, {'link': 'USB', 'feat': True, 'speed': 5}, {'link': 'COM 921600', 'feat': False, 'speed': 16}, {'link': 'COM 921600', 'feat': True, 'speed': 16}, {'link': 'COM 2000000', 'feat': False, 'speed': 16}, {'link': 'COM 2000000', 'feat': True, 'speed': 16}]
+requested -> achieved speed (zero-loss runs that really kept up are marked *):
+  USB          feat=0 asked   1x -> got  1.00x * zero loss
+  USB          feat=0 asked   2x -> got  2.00x * zero loss
+  USB          feat=0 asked   3x -> got  3.00x * zero loss
+  USB          feat=0 asked   4x -> got  4.00x * zero loss
+  USB          feat=0 asked   5x -> got  5.00x * zero loss
+  USB          feat=0 asked   6x -> got  6.00x * zero loss
+  USB          feat=0 asked   8x -> got  8.00x   LOSS
+  USB          feat=0 asked  10x -> got 10.00x   LOSS
+  USB          feat=1 asked   1x -> got  1.00x * zero loss
+  USB          feat=1 asked   2x -> got  2.00x * zero loss
+  USB          feat=1 asked   3x -> got  3.00x * zero loss
+  USB          feat=1 asked   4x -> got  4.00x * zero loss
+  USB          feat=1 asked   5x -> got  5.00x * zero loss
+  USB          feat=1 asked   6x -> got  6.00x   LOSS
+  USB          feat=1 asked   8x -> got  8.00x   LOSS
+  COM 921600   feat=0 asked   1x -> got  1.00x * zero loss
+  COM 921600   feat=0 asked   2x -> got  2.00x * zero loss
+  COM 921600   feat=0 asked   3x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked   4x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked   5x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked   6x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked   8x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked  10x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked  12x -> got  2.83x   zero loss
+  COM 921600   feat=0 asked  16x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked   1x -> got  1.00x * zero loss
+  COM 921600   feat=1 asked   2x -> got  2.00x * zero loss
+  COM 921600   feat=1 asked   3x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked   4x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked   5x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked   6x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked   8x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked  10x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked  12x -> got  2.83x   zero loss
+  COM 921600   feat=1 asked  16x -> got  2.83x   zero loss
+  COM 2000000  feat=0 asked   1x -> got  1.00x * zero loss
+  COM 2000000  feat=0 asked   2x -> got  2.00x * zero loss
+  COM 2000000  feat=0 asked   3x -> got  3.00x * zero loss
+  COM 2000000  feat=0 asked   4x -> got  4.00x * zero loss
+  COM 2000000  feat=0 asked   5x -> got  5.00x * zero loss
+  COM 2000000  feat=0 asked   6x -> got  6.00x * zero loss
+  COM 2000000  feat=0 asked   8x -> got  6.08x   zero loss
+  COM 2000000  feat=0 asked  10x -> got  6.07x   zero loss
+  COM 2000000  feat=0 asked  12x -> got  6.08x   zero loss
+  COM 2000000  feat=0 asked  16x -> got  6.07x   zero loss
+  COM 2000000  feat=1 asked   1x -> got  1.00x * zero loss
+  COM 2000000  feat=1 asked   2x -> got  2.00x * zero loss
+  COM 2000000  feat=1 asked   3x -> got  3.00x * zero loss
+  COM 2000000  feat=1 asked   4x -> got  4.00x * zero loss
+  COM 2000000  feat=1 asked   5x -> got  5.00x * zero loss
+  COM 2000000  feat=1 asked   6x -> got  6.00x * zero loss
+  COM 2000000  feat=1 asked   8x -> got  6.08x   zero loss
+  COM 2000000  feat=1 asked  10x -> got  6.07x   zero loss
+  COM 2000000  feat=1 asked  12x -> got  6.08x   zero loss
+  COM 2000000  feat=1 asked  16x -> got  6.06x   zero loss
+fastest requested speed with zero loss AND kept up: [{'link': 'USB', 'feat': False, 'speed': 6}, {'link': 'USB', 'feat': True, 'speed': 5}, {'link': 'COM 921600', 'feat': False, 'speed': 2}, {'link': 'COM 921600', 'feat': True, 'speed': 2}, {'link': 'COM 2000000', 'feat': False, 'speed': 6}, {'link': 'COM 2000000', 'feat': True, 'speed': 6}]
+COM 3,000,000 feat=0 speed=0: 288,896 B/s = 9.03x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+COM 3,000,000 feat=1 speed=0: 287,535 B/s = 8.99x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+COM 4,000,000 feat=0 speed=0: 376,965 B/s = 11.78x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+COM 4,000,000 feat=1 speed=0: 370,913 B/s = 11.59x real time; zero loss (samples 320000, gaps 0, bad_crc 0, uart_err 0, lost feat 0, bad back 0)
+5000000: cannot switch (no reply from the board (right port? right baud? sketch flashed?))

@@ -1,0 +1,10 @@
+Arduino IDE, Tools menu, as used by Team 27 (esp32 board package 3.3.12):
+  Board ............ ESP32S3 Dev Module
+  USB CDC On Boot .. Enabled
+  USB Mode ......... Hardware CDC and JTAG (default)
+  PSRAM ............ OPI PSRAM          <- the N16R8 has 8 MB of octal PSRAM; default "Disabled" gives "ERR no psram"
+  Flash Size ....... 16MB (128Mb)       <- default 4MB
+  Partition Scheme . (ignored) partitions.csv in this folder is used instead: 2 MB app + 13.9 MB LittleFS
+  CPU Frequency .... 240MHz
+  Upload Speed ..... 921600
+arduino-cli FQBN: esp32:esp32:esp32s3:CDCOnBoot=cdc,PSRAM=opi,FlashSize=16M

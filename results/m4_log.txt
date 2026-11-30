@@ -1,0 +1,43 @@
+predicted: {'samples': 2304000, 'packets': 7200, 'frames': 7199, 'bytes': 4608000}
+
+== full 144-clip run, speed 1, COM 2 Mbaud ==
+  OK  packets_sent == predicted              got 7200  want 7200
+  OK  board frames_ok == packets + END       got 7201  want 7201
+  OK  seq_gaps == 0                          got 0  want 0
+  OK  bad_crc (laptop->board) == 0           got 0  want 0
+  OK  dup == 0                               got 0  want 0
+  OK  uart_errors == 0                       got 0  want 0
+  OK  board samples == sent                  got 2304000  want 2304000
+  OK  lost_samples == 0                      got 0  want 0
+  OK  stored bytes == sent                   got 4608000  want 4608000
+  OK  store_full == 0                        got 0  want 0
+  OK  PSRAM CRC == laptop CRC                got 3544481407  want 3544481407
+  OK  features received == expected          got 7199  want 7199
+  OK  expected == predicted                  got 7199  want 7199
+  OK  bad_crc (board->laptop) == 0           got 0  want 0
+  OK  first_sample == 320 * frame number     got 0  want 0
+  lag median 16.0 ms, 99th pct 16.4 ms, max 27.9 ms; board vs NumPy max 0.00020 dB
+
+== skip_10_11_200: skip=(10, 11, 200) corrupt=() ==
+  board: seq_gaps=3 bad_crc=0 lost_samples=960 samples=95040 (sent 95040 of 96000)
+  features: 294 received of 299; missing frames [9, 10, 11, 199, 200]
+  missing frames == frames that touch a lost packet: True
+  every first_sample on the true grid: True; features vs NumPy at true position: max 0.00009 dB
+  stored recording: lost packets are zeros, all else byte-exact: True
+
+== skip_first: skip=(0,) corrupt=() ==
+  board: seq_gaps=1 bad_crc=0 lost_samples=320 samples=12480 (sent 12480 of 12800)
+  features: 38 received of 39; missing frames [0]
+  missing frames == frames that touch a lost packet: True
+  every first_sample on the true grid: True; features vs NumPy at true position: max 0.00005 dB
+  stored recording: lost packets are zeros, all else byte-exact: True
+
+== corrupt_50: skip=() corrupt=(50,) ==
+  board: seq_gaps=1 bad_crc=1 lost_samples=320 samples=31680 (sent 32000 of 32000)
+  features: 97 received of 99; missing frames [49, 50]
+  missing frames == frames that touch a lost packet: True
+  every first_sample on the true grid: True; features vs NumPy at true position: max 0.00005 dB
+  stored recording: lost packets are zeros, all else byte-exact: True
+
+frames per class: {'on': 1176, 'off': 1176, 'stop': 1176, 'go': 1176, '_unknown': 1176, '_silence': 1176, '_straddle': 0}
+saved team27_board_dataset.npz

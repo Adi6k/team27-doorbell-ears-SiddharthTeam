@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+REPORT.html
+TEAMS.csv
+VIDEO_SCRIPT.md
+FORM_ANSWERS.md

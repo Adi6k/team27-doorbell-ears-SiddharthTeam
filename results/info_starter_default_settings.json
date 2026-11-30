@@ -1,0 +1,28 @@
+{
+ "com": {
+  "cpu_mhz": 240,
+  "heap_free": 256100,
+  "heap_largest": 204788,
+  "psram_size": 0,
+  "psram_free": 0,
+  "psram_largest": 0,
+  "flash_chip": 16777216,
+  "fs_total": 1441792,
+  "fs_used": 8192,
+  "stored": 0,
+  "where": "none"
+ },
+ "usb": {
+  "cpu_mhz": 240,
+  "heap_free": 256100,
+  "heap_largest": 204788,
+  "psram_size": 0,
+  "psram_free": 0,
+  "psram_largest": 0,
+  "flash_chip": 16777216,
+  "fs_total": 1441792,
+  "fs_used": 8192,
+  "stored": 0,
+  "where": "none"
+ }
+}

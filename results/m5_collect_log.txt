@@ -1,0 +1,4 @@
+16k_i8_S1       : 7199/7199 frames, zero loss True, board vs NumPy (same quantised samples) max 0.00006 dB
+16k_i8_S0.75    : 7199/7199 frames, zero loss True, board vs NumPy (same quantised samples) max 0.00007 dB
+16k_i8_S0.5     : 7199/7199 frames, zero loss True, board vs NumPy (same quantised samples) max 0.00007 dB
+8k_i16_nofilter : 7199/7199 frames, zero loss True, board vs NumPy (same quantised samples) max 0.00008 dB

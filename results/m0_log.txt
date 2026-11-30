@@ -1,0 +1,23 @@
+INFO: {'cpu_mhz': 240, 'heap_free': 249692, 'heap_largest': 155636, 'psram_size': 0, 'psram_free': 0, 'psram_largest': 0, 'flash_chip': 16777216, 'fs_total': 1441792, 'fs_used': 8192, 'stored': 0, 'where': 'none'}
+store=psram -> ERR no psram (Tools > PSRAM)
+ask 8 MB of SRAM -> ERR alloc sram want=8000000 largest=151540
+SRAM holds 151,040 B = 4.72 s of 16 kHz int16; CRC matches {'where': 'sram', 'n': 151040, 'crc': 456378584}
+largest+4 KB -> ERR alloc sram want=155636 largest=151540
+slow features on COM: 51 of 499 frames back, median 1855288.0 us/frame, last lag 93.79646875 s; board says {'why': 'timeout', 'frames_ok': 52, 'bad_crc': 3, 'bad_len': 0, 'seq_gaps': 0, 'dup': 0, 'samples': 16640, 'stored': 0, 'where': 'none', 'store_full': 0, 'features': 51, 'max_us': 1873935, 'avg_us': 1856656, 'uart_errors': 2247, 'ms': 92949}
+slow features on USB: 54 of 499 frames back, median 1855280.5 us/frame, last lag 99.37748024999999 s; board says {'why': 'timeout', 'frames_ok': 55, 'bad_crc': 2, 'bad_len': 0, 'seq_gaps': 418, 'dup': 0, 'samples': 17600, 'stored': 0, 'where': 'none', 'store_full': 0, 'features': 54, 'max_us': 1911246, 'avg_us': 1857555, 'uart_errors': 0, 'ms': 98593}
+starter with skip=(10,11,200): board summary None
+first_sample error vs the true time, per frame (0 = correct): {0: 1}
+Traceback (most recent call last):
+  File "/Users/adi/Downloads/edge_ai_assignment1/assignment2/team_27_module2/m0_starter_baseline.py", line 83, in <module>
+    r0 = b.stream(dsp.pack(x16[:320 * 20], "i16"), fs=16000, fmt="i16", win=32, hop=320, nfft=32, mels=8,
+  File "/Users/adi/Downloads/edge_ai_assignment1/assignment2/team_27_module2/board_link.py", line 158, in stream
+    rep = self.cmd(line)
+  File "/Users/adi/Downloads/edge_ai_assignment1/assignment2/team_27_module2/board_link.py", line 79, in cmd
+    return self._line()
+  File "/Users/adi/Downloads/edge_ai_assignment1/assignment2/team_27_module2/board_link.py", line 74, in _line
+    raise TimeoutError("no reply from the board (right port? right baud? sketch flashed?)")
+TimeoutError: no reply from the board (right port? right baud? sketch flashed?)
+skip_starter skip=(10, 11, 200): board seq_gaps=3 frames_ok=248 samples=79040; features back 2470 of 2500
+   true start - claimed first_sample (samples) -> number of frames: {0: 100, 640: 1880, 960: 490}
+skip0_starter skip=(0,): board seq_gaps=0 frames_ok=20 samples=6080; features back 190 of 200
+   true start - claimed first_sample (samples) -> number of frames: {320: 190}

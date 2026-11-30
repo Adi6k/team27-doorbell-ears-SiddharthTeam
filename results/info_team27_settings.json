@@ -1,0 +1,13 @@
+{
+ "cpu_mhz": 240,
+ "heap_free": 292008,
+ "heap_largest": 237556,
+ "psram_size": 8388608,
+ "psram_free": 8350688,
+ "psram_largest": 8257524,
+ "flash_chip": 16777216,
+ "fs_total": 14548992,
+ "fs_used": 8192,
+ "stored": 0,
+ "where": "none"
+}
